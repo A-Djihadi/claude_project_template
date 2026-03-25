@@ -1,0 +1,17 @@
+{
+  "environment": {
+    "localOs": "A_PERSONNALISER_OS",
+    "runtime": "A_PERSONNALISER_RUNTIME",
+    "packageManager": "A_PERSONNALISER_PACKAGE_MANAGER"
+  },
+  "commands": {
+    "dev": "A_PERSONNALISER_COMMANDE_DEV",
+    "test": "A_PERSONNALISER_COMMANDE_TEST",
+    "lint": "A_PERSONNALISER_COMMANDE_LINT",
+    "build": "A_PERSONNALISER_COMMANDE_BUILD"
+  },
+  "notes": [
+    "Fichier local a adapter apres duplication du template",
+    "Ne pas y stocker de secret"
+  ]
+}

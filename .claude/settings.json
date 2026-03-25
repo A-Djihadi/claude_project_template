@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/json",
+  "project": {
+    "name": "A_PERSONNALISER_PROJET",
+    "owner": "A_PERSONNALISER_OWNER",
+    "language": "fr",
+    "goals": [
+      "Accelerer le developpement avec une base IA fiable",
+      "Uniformiser les conventions entre projets",
+      "Reduire le temps de demarrage des nouveaux repositories"
+    ]
+  },
+  "defaults": {
+    "planning": "light",
+    "testing": "prefer-local-validation",
+    "documentation": "keep-updated",
+    "security": "shift-left"
+  },
+  "agentRouting": {
+    "code-review": ".claude/agents/code-reviewer.md",
+    "security": ".claude/agents/security-auditor.md",
+    "frontend": ".claude/engineering/frontend-developer.md",
+    "backend": ".claude/engineering/backend-architect.md",
+    "devops": ".claude/engineering/devops-automator.md",
+    "ai": ".claude/engineering/ai-engineer.md"
+  },
+  "qualityGates": {
+    "requireTestsForLogicChanges": true,
+    "requireSecurityReviewForAuthChanges": true,
+    "requireDocsUpdateForWorkflowChanges": true
+  }
+}
